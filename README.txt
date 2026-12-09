@@ -1,8 +1,7 @@
 OPM AND MOPM ENUMERATION — SUPPLEMENTARY CODE
 ==============================================
 
-These Python scripts reproduce the OPM counts and implement the MOPM
-enumeration methods described in the accompanying article.
+These Python scripts reproduce the OPM counts and implement the MOPM enumeration methods described in the manuscript: Ordinal proximity measures: Structural characterization, metrizability and enumeration by Silvia Prieto-Herráez, J. Manuel Cascón, Rocío de Andrés Calle, Universidad de Salamanca, SPAIN.
 
 FILES
 -----
